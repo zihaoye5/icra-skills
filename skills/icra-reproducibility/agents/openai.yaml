@@ -1,0 +1,4 @@
+interface:
+  display_name: "ICRA Reproducibility"
+  short_description: "Audit ICRA code, data, artifact, and provenance statements"
+  default_prompt: "Help me turn my code, data, run, checkpoint, and figure-source notes into an ICRA-style reproducibility and artifact statement with missing-field checks."

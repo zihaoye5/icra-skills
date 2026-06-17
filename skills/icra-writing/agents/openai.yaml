@@ -1,0 +1,4 @@
+interface:
+  display_name: "ICRA Writing"
+  short_description: "Draft ICRA robotics and algorithm paper sections"
+  default_prompt: "Help me turn my claims, results, figures, or Chinese notes into an ICRA-style robotics or algorithm paper section with a clear baseline, ablation, and claim-evidence map."
