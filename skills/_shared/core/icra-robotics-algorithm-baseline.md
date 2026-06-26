@@ -28,6 +28,12 @@ and algorithm papers. It replaces Nature/biomedical defaults.
 5. Limits: explicitly state simulation-only scope, missing real-robot evidence,
    limited task families, baseline gaps, and metric approximations when present.
 
+When the task asks to emulate, audit, or learn from ICRA algorithm-improvement
+papers, also load `icra-algorithm-improvement-patterns.md`. Use it for reward
+design, training-schedule, learned-sampler, planner, imitation, and plug-in
+module papers where the contribution is an algorithmic change rather than a
+new robot platform.
+
 ## Baseline And Ablation Chain
 
 For robotics/algorithm papers, organize evidence around a chain like:
@@ -44,7 +50,7 @@ backbone and training protocol as comparable as possible.
 
 ## AMP-LPPG / PaLSE Project Anchor
 
-When working inside `/Users/a1234/Documents/AMP_LPPG_output`, use this local
+When working inside `/Users/a1234/Documents/AMP_LPPG_projects`, use this local
 anchor unless the user overrides it:
 
 - Current title: `PaLSE: Progress-Aware Lexicographic Subproblem Exploration

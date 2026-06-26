@@ -60,7 +60,7 @@ axes:
     detect: |
       Use the venue value the user names. If the user says ICRA, robotics,
       robot learning, embodied AI, control, algorithm paper, or this workspace
-      is /Users/a1234/Documents/AMP_LPPG_output, use icra. If they explicitly
+      is /Users/a1234/Documents/AMP_LPPG_projects, use icra. If they explicitly
       name a Nature subjournal, use nature. If they name Nature Communications,
       use nat-comms. Otherwise generic.
     values:
@@ -87,3 +87,5 @@ references:
       path: references/latex-layout.md
     - condition: ICRA robotics or algorithm baseline chain, PaLSE paper alignment, reviewer-risk boundaries, or conference-paper framing is needed
       path: ../_shared/core/icra-robotics-algorithm-baseline.md
+    - condition: polishing toward ICRA algorithm-improvement style, repairing method/baseline/ablation wording, reward-design or training-mechanism claims, or PaLSE algorithm-paper framing
+      path: ../_shared/core/icra-algorithm-improvement-patterns.md

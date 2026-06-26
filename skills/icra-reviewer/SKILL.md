@@ -28,14 +28,18 @@ user wants point-by-point replies after receiving reviews, use `icra-response`.
    metrics, experiments, visible limitations, and missing materials.
 3. Check the ICRA baseline chain. For AMP-LPPG / PaLSE, verify
    `fixed-weight AMP -> uniform AMP-LPPG / no-PaLSE -> PaLSE`.
-4. Evaluate evidence support and reviewer risk.
-5. Generate three reports with different emphasis:
+4. If the manuscript is an algorithm-improvement paper, audit it against the
+   pattern in `../_shared/core/icra-algorithm-improvement-patterns.md`: concrete
+   robotics failure mode, precise module change, structural baseline, isolated
+   ablation, simple headline figure, and bounded claims.
+5. Evaluate evidence support and reviewer risk.
+6. Generate three reports with different emphasis:
    - Reviewer 1: novelty and positioning.
    - Reviewer 2: method correctness and reproducibility.
    - Reviewer 3: experiments, baselines, ablations, metrics, and clarity.
-6. Generate a cross-review synthesis with accept/reject risk, strongest fixes,
+7. Generate a cross-review synthesis with accept/reject risk, strongest fixes,
    and what must not be overclaimed.
-7. Run a groundedness QA pass.
+8. Run a groundedness QA pass.
 
 ## Output Format
 
@@ -82,6 +86,9 @@ Cross-review synthesis
 
 - Read `../_shared/core/icra-robotics-algorithm-baseline.md` for the default
   ICRA robotics/algorithm baseline and AMP-LPPG / PaLSE anchor.
+- Read `../_shared/core/icra-algorithm-improvement-patterns.md` when judging
+  reward-design, training-schedule, imitation, planning, learned plug-in module,
+  or PaLSE-style algorithm-improvement papers.
 - Use the existing `references/qa-checklist.md` only as a generic groundedness
   check; ignore Nature-specific editorial-fit criteria unless the user asks for
   a Nature-style review.

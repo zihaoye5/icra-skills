@@ -50,6 +50,8 @@ references:
       path: references/common-patterns.md
     - condition: ICRA robotics or algorithm figure framing, two-column paper needs, baseline/ablation visualization, or PaLSE paper alignment
       path: ../_shared/core/icra-robotics-algorithm-baseline.md
+    - condition: ICRA algorithm-improvement figure style, framework/pipeline panels, experimental-design tables, structural ablation plots, reward-design/training-mechanism visuals, or PaLSE Fig. 1 framing
+      path: ../_shared/core/icra-algorithm-improvement-patterns.md
     - condition: "end-to-end walkthroughs: bars, trends, heatmaps"
       path: references/tutorials.md
     - condition: "radar, 3D sphere, fill_between, scatter patterns"

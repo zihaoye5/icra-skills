@@ -44,3 +44,5 @@ references:
       path: references/grounding-rules.md
     - condition: robotics/algorithm paper reading lens, baseline/ablation extraction, or PaLSE paper alignment is needed
       path: ../_shared/core/icra-robotics-algorithm-baseline.md
+    - condition: reading ICRA algorithm-improvement papers to extract method modules, writing style, baseline/ablation design, reward/training/planning mechanisms, or reusable PaLSE lessons
+      path: ../_shared/core/icra-algorithm-improvement-patterns.md
